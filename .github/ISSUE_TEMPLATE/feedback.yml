@@ -1,0 +1,16 @@
+name: Feedback or idea
+description: Tell us what you think or what you would like to see in Undercard
+labels: ["feedback"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What is on your mind?
+      description: English, Portuguese or Spanish.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: ["Fight night and corner", "Career", "Life outside the cage", "World and roster", "Interface", "Sound", "Other"]
